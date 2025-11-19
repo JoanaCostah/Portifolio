@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Portfólio</title>
+</head>
+
+<body>
+    <header>
+        <h1>Portifolio</h1>
+        <ul id="list-cabecalho">
+            <li id="list">Sobre</li>
+            <li id="list">Projetos</li>
+            <li id="list">Contato</li>
+        </ul>
+    </header>
+
+    <main>
+
+        <div id="conteudo">
+            <div id="blocos">
+                <h1>Sobre Mim</h1>
+                <p>Olá! Sou Joana, desenvolvedora júnior apaixonada por tecnologia.</p>
+                <p>Atualmente faço o curso de Desenvolvimento de Sistemas no SENAI, pretendo me especializar na área de
+                programação aprendendo HTML e CSS, também linguagens como C#, Java e JavaScript e me tornar uma desenvolvedora full-stack.</p>
+            </div>
+
+            <div id="blocos">
+                <h1>Projetos</h1>
+                <ul id="list-projetos">
+                    <li id="listProjetos">Site Pessoal com CSS e JavaScript</li>
+                </ul>
+            </div>
+
+            <div id="blocos">
+                <h1>Contato</h1>
+                <p>Entre em contato comigo!</p>
+                <form id="formContato">
+                    <input type="text" id="nome" placeholder="Seu nome" required />
+                    <input type="email" id="email" placeholder="Seu e-mail" required />
+                    <textarea id="mensagem" placeholder="Sua mensagem" required></textarea>
+                    <button type="submit"> Enviar </button>
+                </form>
+                <p id="mensagemSucesso" class="oculto"> Mensagem enviada com sucesso!</p>
+            </div>
+        </div>
+
+        <div id="img">
+            <img src="./Joana.png" alt="">
+        </div>
+
+    </main>
+
+    <footer>
+        <p> <strong>2025 Joana Costa</strong></p>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+
+</html>
